@@ -1,0 +1,304 @@
+{
+  "ui": {
+    "title": "AP865 Guide",
+    "language": "Select language",
+    "tabs": ["Cream Guide", "Aftercare"],
+    "groups": ["Quick guide", "By treatment"],
+    "heads": ["What to expect and how to care", "Notes for specific treatments", "Call the clinic right away · +82-2-567-0865", "Emergency"],
+    "creamNote": "For products supplied by the clinic. Your individual prescription and clinician’s instructions take priority.",
+    "careNote": "This is general guidance. If you were given separate instructions at your visit, follow those first. For questions, contact us on KakaoTalk or at +82-2-567-0865.",
+    "footer": ["HOW TO USE · Cream Guide", "AFTERCARE · After Your Treatment"]
+  },
+  "summary": [
+    {
+      "t": "After laser, lifting or skin care",
+      "for": "Laser · energy-based lifting · skin care",
+      "steps": [
+        "Redness, warmth and swelling usually settle within a few days. Pigmented spots darken first, then flake off over about 1 week. Do not pick scabs.",
+        "For 2–3 days, avoid saunas, hot baths, swimming, strenuous exercise, retinol, scrubs and strong massage. After resurfacing or microneedling lasers, avoid these and alcohol for 1 week.",
+        "After resurfacing, microneedling or acne extraction, wash your face and wear makeup only from the time you were told (at least 6 hours).",
+        "Always use sunscreen and moisturiser, and avoid strong sunlight for 1 week.",
+        "For cold compresses, wrap in a cloth and apply briefly. Do not put ice directly on the skin."
+      ],
+      "extras": [
+        ["Thermage or XERF for the eye area", "Do not rub your eyes today. Wear contact lenses from the next day."],
+        ["If you had anaesthesia", "While the area is numb, avoid hot or chewy food. Contact us if numbness lasts more than a day."]
+      ],
+      "call": ["Blisters, oozing or pus", "Pain that keeps getting worse", "Skin turning black or white", "Bleeding that does not stop", "Weakness at the corner of the mouth or eyebrow", "Eye pain or changes in vision", "Ear pain (after hyperbaric oxygen)", "Cola-coloured urine"],
+      "after": "If you cannot reach us by phone, go to the nearest emergency room.",
+      "sos": "Call 119 (Korea’s emergency number) immediately if you have difficulty breathing, or swelling of the lips or face with hives all over the body."
+    },
+    {
+      "t": "After injection treatments",
+      "for": "Skin boosters · fillers · botulinum toxin · thread lifting · fat-dissolving injections · IV drips",
+      "steps": [
+        "Redness, swelling, bruising and small bumps usually settle within a few days (1–2 weeks around the eyes, after thread lifting or fat-dissolving injections).",
+        "For 24 hours, do not press or rub the treated area. Wash your face and wear makeup from the next day.",
+        "For 2–3 days, avoid alcohol, saunas, hot baths, strenuous exercise and facial massage. For collagen stimulators, massage only as you were instructed.",
+        "Results are assessed at about 2 weeks for fillers, 1–2 weeks for botulinum toxin, and several weeks for collagen stimulators."
+      ],
+      "extras": [
+        ["Thread lifting", "For 2 weeks, avoid opening your mouth wide, chewy food, massage and dental treatment. Do not smoke for 1 week."],
+        ["Jawline toxin · nose filler", "After jawline toxin, cut down on chewy food for 2 weeks. After nose filler, do not wear glasses for 1 week."],
+        ["PRP", "For pain, take acetaminophen (Tylenol) instead of anti-inflammatory painkillers."],
+        ["IV drip", "If you feel dizzy, do not drive today."],
+        ["Placenta injection", "Tell staff that you have had a placenta injection if you donate blood."]
+      ],
+      "call": ["Pain that keeps getting worse", "Skin turning white, or a purplish net-like pattern", "Drooping eyelid or double vision", "Difficulty swallowing or speaking", "Uneven corners of the mouth", "Warmth, pus, or fever of 38°C or higher", "A thread showing through or sticking out"],
+      "after": "If you cannot reach us by phone, go to the nearest emergency room.",
+      "sos": "Call 119 immediately for sudden loss or blurring of vision in one eye, slurred speech, weakness in an arm or leg on one side, severe headache, difficulty breathing, swelling of the lips or face with hives all over the body, chest pain or fainting."
+    },
+    {
+      "t": "After laser and injections on the same day",
+      "for": "Laser and injection treatments received together",
+      "steps": [
+        "Redness, swelling, bruising and warmth usually settle within a few days (1–2 weeks around the eyes). Do not pick scabs.",
+        "For 24 hours, do not press or rub the treated area. Wash your face and wear makeup from the next day.",
+        "For 2–3 days, avoid alcohol, saunas, hot baths, swimming, strenuous exercise, facial massage, retinol and scrubs.",
+        "Always use sunscreen and moisturiser, and avoid strong sunlight for 1 week.",
+        "If you were given a separate time frame, such as for thread lifting or resurfacing lasers, follow that."
+      ],
+      "call": ["Pain that keeps getting worse", "Skin turning white, purplish or black, or a net-like pattern", "Severe blisters, oozing or pus", "Fever of 38°C or higher", "A thread sticking out", "Drooping eyelid or difficulty swallowing"],
+      "after": "If you cannot reach us by phone, go to the nearest emergency room.",
+      "sos": "Call 119 immediately for sudden loss of vision in one eye, double vision, slurred speech, weakness in an arm or leg on one side, difficulty breathing, or swelling of the lips or face with hives all over the body."
+    },
+    {
+      "t": "After sedation or nitrous oxide",
+      "for": "IV sedation · nitrous oxide (laughing gas)",
+      "steps": [
+        "Dizziness and drowsiness may linger. Please rest well.",
+        "IV sedation: for 24 hours, do not drive, drink alcohol or take sleeping pills. Stay with a companion, or make sure someone can reach you.",
+        "Nitrous oxide: do not drive for at least 30 minutes after the last inhalation. If you feel dizzy, do not drive for the rest of the day.",
+        "Start with small sips of water, then light food."
+      ],
+      "sos": "Call 119 immediately or go to the nearest emergency room for difficulty breathing, drowsiness so deep you are hard to wake, repeated vomiting, chest pain, fainting or seizures."
+    },
+    {
+      "t": "After skin care only",
+      "for": "HydraFacial · aqua peel · peels · LDM · LED · manual facial care · modelling mask · hyperbaric oxygen",
+      "steps": [
+        "Redness, tightness and dryness usually settle the same day or the next day.",
+        "Today, do not rub or scrub your skin. Use a gentle cleanser and moisturiser.",
+        "For 2–3 days (3–5 days after a peel), avoid retinol, exfoliants, waxing and saunas, and use sunscreen."
+      ],
+      "call": ["Severe itching, swelling or hives", "Blisters or oozing", "Ear pain (after hyperbaric oxygen)"],
+      "sos": "If you have difficulty breathing or swelling of the lips or face, go to the nearest hospital or call 119 immediately."
+    }
+  ],
+  "detail": [
+    {
+      "t": "Injection treatments (other than botulinum toxin)",
+      "for": "Skin boosters · signature mixes · PRP (skin injection) · steroid (TA) injection · keloid injection · placenta injection",
+      "steps": [
+        "Redness, swelling, bruising and small bumps may last a few days, and up to 1–2 weeks around the eyes.",
+        "For 6 hours, do not touch or press the treated area. Wash your face and wear makeup from the next day.",
+        "For 2–3 days, avoid alcohol, saunas, hot baths, swimming, strenuous exercise and facial massage.",
+        "If redness lasts more than 3 days, send us a photo on KakaoTalk."
+      ],
+      "extras": [
+        ["Radiesse", "Tell staff that you have had Radiesse if you have an X-ray or CT scan."],
+        ["Juvelook Skin · GOURI", "Tiny bumps settle within 1–2 days. Do not squeeze them."],
+        ["PRP", "Avoid smoking for 2–3 days. For pain, take acetaminophen (Tylenol) instead of anti-inflammatory painkillers such as ibuprofen."],
+        ["Steroid (TA) injection · keloid injection", "Do not squeeze or press the injection site. Contact us if the skin becomes dented or turns white. Resume keloid compression or silicone sheets from the next day."],
+        ["Placenta injection", "Tell staff that you have had a placenta injection if you donate blood."]
+      ],
+      "call": ["Pain that keeps getting worse", "Skin turning white or purplish", "Dim or reduced vision", "Warmth or pus", "A lump that keeps growing", "Hives all over the body"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room.",
+      "sos": "If you have difficulty breathing or cannot see well, call 119 first."
+    },
+    {
+      "t": "Filler",
+      "for": "Hyaluronic acid filler · hyaluronidase",
+      "steps": [
+        "Swelling, bruising, firmness and temporary unevenness may last a few days. The final shape is assessed once swelling has gone down (about 2 weeks).",
+        "For 24 hours, do not press or massage the treated area. After nose filler, do not wear glasses for 1 week.",
+        "For 2–3 days, avoid alcohol, saunas, hot baths and strenuous exercise.",
+        "Let us know in advance if you have dental treatment, a vaccination or another facial procedure planned."
+      ],
+      "extras": [
+        ["Hyaluronidase", "The dissolved area may look hollow for a while. Results are assessed after 1–2 weeks."]
+      ],
+      "call": ["Pain that keeps getting worse", "Skin turning white, or a purplish net-like pattern", "Dim or reduced vision", "Severe headache", "Warmth or pus"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room.",
+      "sos": "If you cannot see well, or have slurred speech with weakness in an arm or leg on one side, call 119 first."
+    },
+    {
+      "t": "X-Injector",
+      "for": "X-Injector delivery",
+      "steps": [
+        "Redness, dot-like marks and small bumps at the treated area settle within hours to a few days.",
+        "For 6 hours, do not touch or press the treated area. Wash your face and wear makeup from the next day.",
+        "For 2–3 days, avoid alcohol, saunas, hot baths, swimming and strenuous exercise. Do not pick small scabs."
+      ],
+      "call": ["Pain that keeps getting worse", "Skin turning white or purplish", "Warmth or pus", "Hives all over the body"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Botulinum toxin",
+      "for": "Wrinkles · contouring (jaw, temple, salivary gland) · skin botox · excessive sweating · body",
+      "steps": [
+        "Redness, bruising, swelling at the injection sites, or a headache, may occur briefly.",
+        "Today, do not rub or massage the treated area.",
+        "Today, avoid alcohol, saunas, hot baths and strenuous exercise.",
+        "The effect develops over 1–2 weeks. If the result looks uneven or insufficient, please consult us after 2 weeks."
+      ],
+      "extras": [
+        ["Contouring", "For 2 weeks, cut down on chewy food such as dried squid or gum. The change in volume develops over 2–8 weeks."],
+        ["Excessive sweating", "Resume hair removal and deodorant from the next day."],
+        ["Body", "Do not use foam rollers or massage devices. The treated muscle may feel weaker for a few weeks."]
+      ],
+      "call": ["Drooping eyelid or double vision", "Difficulty swallowing or speaking", "Weakness throughout the body"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room.",
+      "sos": "If you have difficulty breathing, call 119 first."
+    },
+    {
+      "t": "Fat-dissolving injections",
+      "for": "Fat-dissolving injections (under the chin and other areas)",
+      "steps": [
+        "Pain under the chin, marked swelling, bruising, firmness and reduced sensation may last from a few days to 2 weeks. These are normal reactions.",
+        "For 24 hours, do not rub or press hard. If uncomfortable, apply a cold compress wrapped in a cloth for a short time.",
+        "For 2–3 days, avoid alcohol, saunas, hot baths and strenuous exercise. Take prescribed medication as instructed.",
+        "The next session is at least 1 month later."
+      ],
+      "call": ["Uneven corners of the mouth when smiling", "Difficulty swallowing", "Skin breaking down or turning black", "Pain or swelling that keeps getting worse", "Warmth or pus"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room.",
+      "sos": "If you have difficulty breathing or your throat feels tight, call 119 first."
+    },
+    {
+      "t": "Thread lifting",
+      "for": "MINT · Silhouette Soft · Aptos",
+      "steps": [
+        "Swelling, bruising, tightness and skin dimpling may last 1–2 weeks and usually resolve on their own.",
+        "For 2 weeks, avoid opening your mouth wide, chewy food, strong facial expressions, facial massage and dental treatment. Sleep on your back.",
+        "For 1 week, avoid alcohol, smoking, saunas, hot baths and strenuous exercise. Take prescribed medication as instructed.",
+        "Wash your face gently from the next day. Do not press or smooth out needle sites or dimpled areas yourself."
+      ],
+      "call": ["Pain or swelling that keeps getting worse", "Warmth or pus", "A thread showing through or sticking out", "Change in skin colour", "Persistent weakness at the corner of the mouth"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Ultrasound lifting",
+      "for": "Ultherapy PRIME · Sofwave · other ultrasound lifting",
+      "steps": [
+        "Redness, swelling, warmth and tenderness may last a few days (up to several weeks after Ultherapy).",
+        "While redness remains, avoid saunas, hot baths, strong massage, peels and retinol.",
+        "Use moisturiser and sunscreen. If uncomfortable, apply a cold compress wrapped in a cloth for a short time.",
+        "Results develop over several weeks to 3 months."
+      ],
+      "call": ["Weakness or unevenness at the corner of the mouth or eyebrow", "Blisters or oozing", "Line-shaped burns or change in skin colour", "Pain that keeps getting worse", "Persistent reduced sensation"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Radiofrequency lifting",
+      "for": "Thermage FLX · XERF · EXION · EMFACE · other radiofrequency treatments (face and body)",
+      "steps": [
+        "Redness, warmth, swelling, tenderness and muscle soreness may occur temporarily.",
+        "For 24–48 hours, avoid saunas, hot baths, strenuous exercise, strong massage and gua sha.",
+        "Use moisturiser and sunscreen. For cold compresses, wrap in a cloth and apply briefly; do not put ice directly on the skin."
+      ],
+      "extras": [
+        ["Thermage or XERF for the eye area", "Do not rub your eyes today. Wear contact lenses from the next day."],
+        ["EXION microneedling", "Avoid washing your face and makeup for 6 hours. For 3 days, avoid retinol, scrubs and swimming, and do not pick scabs."],
+        ["EMFACE", "Drink plenty of water."]
+      ],
+      "call": ["Blisters, oozing or severe pain", "Skin denting or change in colour", "Persistent reduced sensation or facial unevenness", "Eye pain or changes in vision"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Body treatments",
+      "for": "Onda · Emsculpt NEO",
+      "steps": [
+        "Warmth, redness, muscle soreness, stiffness, swelling, bruising and firmness may last a few days.",
+        "Drink plenty of water. Today, avoid strenuous exercise of the treated area, saunas and hot baths.",
+        "If uncomfortable, apply a cold compress wrapped in a cloth for a short time. Do not put ice directly on the skin.",
+        "Results build with each session, so please come at the intervals you were given."
+      ],
+      "call": ["Pain or swelling that keeps getting worse", "Blisters or oozing", "Change in skin colour", "Severe loss of sensation", "Urine turning dark like cola"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Laser and light",
+      "for": "BBL HERO · laser toning · other laser and light treatments",
+      "steps": [
+        "You may have redness, warmth and itching. Pigmented spots may darken briefly, then flake off over about 1 week, or small scabs may form.",
+        "Do not rub or pick darkened areas or scabs.",
+        "For 1 week, avoid strong sunlight and tanning, and use plenty of moisturiser and sunscreen.",
+        "For 2–3 days, avoid saunas, hot baths, swimming, strenuous exercise, retinol, scrubs and exfoliants."
+      ],
+      "call": ["Blisters, oozing or pus", "Pain that keeps getting worse", "Skin becoming much darker or lighter", "Changes in vision"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Resurfacing and microneedling lasers",
+      "for": "UltraClear · Potenza · CO2 removal of moles and warts",
+      "steps": [
+        "Redness, swelling, warmth, stinging, pinpoint bleeding and fine scabs may last 3–7 days.",
+        "Use the repair cream, ointment or healing patches as instructed. Do not pick or rub scabs.",
+        "Wash your face and wear makeup only from the time the clinic told you. For 1 week, avoid alcohol, saunas, swimming, strenuous exercise, retinol, acids and scrubs.",
+        "Avoid strong sunlight and always use sunscreen. Where a mole or wart was removed, keep applying sunscreen for several months after it has healed."
+      ],
+      "call": ["Blisters, oozing or pus", "Pain or redness that keeps getting worse", "Small blisters around the lips", "Bleeding that does not stop", "Fever"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room."
+    },
+    {
+      "t": "Skin care",
+      "for": "HydraFacial · aqua peel · peels · acne extraction · LDM · manual facial care · hyperbaric oxygen · LED · modelling mask",
+      "steps": [
+        "Redness, stinging, tightness, dryness, fine flaking or small breakouts may occur briefly.",
+        "Today, do not rub, scrub or massage your skin. Use a gentle cleanser and moisturiser.",
+        "For 2–3 days (3–5 days after a peel), avoid retinol, acids, exfoliants, waxing, saunas, hot baths and swimming, and use sunscreen."
+      ],
+      "extras": [
+        ["Acne extraction", "For 6 hours, do not touch the area or wear makeup. Do not pick scabs or squeeze further."],
+        ["Hyperbaric oxygen", "If your ears feel blocked, try swallowing or yawning, and do not blow your nose hard. Contact us if you have ear pain or reduced hearing."]
+      ],
+      "call": ["Severe itching, swelling or hives", "Blisters or oozing", "Pain that keeps getting worse"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room.",
+      "sos": "If you have difficulty breathing, or swelling of the lips or face with hives all over the body, call 119 first."
+    },
+    {
+      "t": "IV drips and intravenous treatments",
+      "for": "Nutrient IV · NAD+ IV · niacin injection · intravenous PRP",
+      "steps": [
+        "Pain or bruising at the needle site, mild dizziness, tiredness, nausea or headache may occur.",
+        "Today, drink plenty of water and avoid alcohol and strenuous exercise. If you feel dizzy, do not drive.",
+        "Do not rub the needle site. If it is swollen and sore, rest your arm comfortably."
+      ],
+      "extras": [
+        ["Niacin injection", "Flushing and a hot feeling in the face and neck usually settle within 2 hours. Avoid hot drinks and saunas today. Contact us if your eyes or skin turn yellow."]
+      ],
+      "call": ["Swelling or redness at the needle site that spreads or hardens", "Fever of 38°C or higher, or chills", "Severe headache or vomiting that continues", "Swelling and pain in one arm or leg"],
+      "after": "Outside clinic hours, go straight to the nearest emergency room.",
+      "sos": "If you have difficulty breathing, chest pain, severe palpitations, fainting or hives all over the body, call 119 first."
+    },
+    {
+      "t": "Numbing cream · nerve block",
+      "for": "Please read together with the guidance for your treatment",
+      "extras": [
+        ["Numbing cream", "The numb feeling wears off within 1–2 hours. If the area around your mouth is numb, avoid hot food until feeling returns."],
+        ["Nerve block", "Numbness of the lips and cheeks usually wears off within a few hours. Until then, avoid hot or chewy food and take care not to bite your lips or cheeks. Contact us if numbness has not gone after a day."]
+      ]
+    },
+    {
+      "t": "Nitrous oxide (inhaled sedation)",
+      "for": "Nitrous oxide (laughing gas)",
+      "steps": [
+        "Dizziness, drowsiness and nausea may linger. Rest until you feel back to normal.",
+        "For 30 minutes after the last inhalation, do not drive, cycle, ride a scooter or operate machinery.",
+        "If you still feel dizzy or drowsy after that, do not drive for the rest of the day. Today, avoid alcohol and do not take sleeping pills or sedatives on your own."
+      ],
+      "sos": "Call 119 or go to the nearest emergency room right away for difficulty breathing, repeated vomiting, fainting, severe headache or reduced consciousness."
+    },
+    {
+      "t": "IV sedation",
+      "for": "IV sedation (sleep anaesthesia)",
+      "steps": [
+        "For 24 hours, do not stay alone. Stay with a companion, or make sure someone can check on you regularly.",
+        "For 24 hours, do not drive, cycle, ride a scooter or operate machinery, drink alcohol, make important decisions or sign contracts, or take sleeping pills or sedatives on your own.",
+        "If you do not feel sick, start with small sips of water, then light food. If you vomit repeatedly, do not force yourself to eat.",
+        "Please also read the guidance for the treatment you received."
+      ],
+      "sos": "Call 119 or go to the nearest emergency room right away for difficulty breathing, drowsiness so deep you are hard to wake, repeated vomiting, chest pain, fainting, seizures or reduced consciousness."
+    }
+  ]
+}
